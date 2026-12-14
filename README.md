@@ -39,7 +39,7 @@
 │  │                                              │  │                                                        │
 │  │   > CLOUD & INFRASTRUCTURE                   │  │   DevOps      : Docker, Kubernetes, Helm               │
 │  │   [################----]                     │  │                Terraform, Jenkins, Ansible             │
-│  │                                              │  │                GitHub Actions, Nginx                   │
+│  │                                              │  │                GitHub Actions, Nginx, Apache WebServer │
 │  │   > AUTOMATION & CI/CD                       │  │                                                        │
 │  │   [##############------]                     │  │   Cloud       : Google Cloud, AWS, Azure               │
 │  │                                              │  │                                                        │
