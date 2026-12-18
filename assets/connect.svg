@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="64" viewBox="0 0 860 64">
+  <style>
+    .btn rect { fill: #161b22; stroke-width: 2; rx: 8; }
+    .btn text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 600; text-anchor: middle; dominant-baseline: middle; }
+    .glow { animation: pulse 2.4s ease-in-out infinite; }
+    .sweep { fill: url(#shine); animation: sweep 3s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { stroke-opacity: .35; } 50% { stroke-opacity: 1; } }
+    @keyframes sweep { 0% { transform: translateX(-200px); } 60%,100% { transform: translateX(900px); } }
+  </style>
+  <defs>
+    <linearGradient id="shine" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="0" y="0" width="860" height="64" rx="8"/></clipPath>
+  </defs>
+
+  <!-- GitHub -->
+  <g class="glow">
+    <rect x="4" y="8" width="150" height="48" rx="10" fill="#181717" stroke="#8b949e"/>
+    <text x="79" y="32" fill="#ffffff">GitHub</text>
+  </g>
+  <!-- LinkedIn -->
+  <g class="glow" style="animation-delay:.3s">
+    <rect x="166" y="8" width="150" height="48" rx="10" fill="#0A66C2" stroke="#58a6ff"/>
+    <text x="241" y="32" fill="#ffffff">LinkedIn</text>
+  </g>
+  <!-- X -->
+  <g class="glow" style="animation-delay:.6s">
+    <rect x="328" y="8" width="150" height="48" rx="10" fill="#000000" stroke="#8b949e"/>
+    <text x="403" y="32" fill="#ffffff">X</text>
+  </g>
+  <!-- Instagram -->
+  <g class="glow" style="animation-delay:.9s">
+    <rect x="490" y="8" width="150" height="48" rx="10" fill="#E4405F" stroke="#ff8fa3"/>
+    <text x="565" y="32" fill="#ffffff">Instagram</text>
+  </g>
+  <!-- Gmail -->
+  <g class="glow" style="animation-delay:1.2s">
+    <rect x="652" y="8" width="150" height="48" rx="10" fill="#EA4335" stroke="#ff8a80"/>
+    <text x="727" y="32" fill="#ffffff">Gmail</text>
+  </g>
+</svg>
