@@ -90,7 +90,7 @@
 [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/CKay_Not_Found)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/the_barred_photographer/)
 <a href="mailto:chaitanyakherdikar@gmail.com">
-  <img width="640" height="640" alt="email" src="https://github.com/user-attachments/assets/6ae978f7-2592-4fae-a52a-816a58a8993d" />
+  <img width="40" height="40" alt="email" src="https://github.com/user-attachments/assets/6ae978f7-2592-4fae-a52a-816a58a8993d" />
 
 </a>
 
