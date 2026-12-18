@@ -36,8 +36,6 @@
 
 ### 🏢 Enterprise & Project Management
 
-### 🏢 Enterprise & Project Management
-
 <img src="https://cdn.simpleicons.org/sap/008FD3" width="64" height="64" alt="SAP" />
 <img src="https://cdn.simpleicons.org/jira/2684FF" width="64" height="64" alt="Jira" />
 
