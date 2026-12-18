@@ -89,6 +89,11 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chaitanya-kherdikar-3b6320381/)
 [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/CKay_Not_Found)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/the_barred_photographer/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:chaitanyakherdikar@gmail.com)
+<a href="mailto:chaitanyakherdikar@gmail.com">
+  <img width="640" height="640" alt="email" src="https://github.com/user-attachments/assets/6ae978f7-2592-4fae-a52a-816a58a8993d" />
+
+</a>
+
+
 
 </div>
